@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div id="container">
+        <div id="card">
+            <h1>Contact Us</h1>
+
+             <form id="contact_form">
+
+            <div id="fullname">
+                <div id="firstname">
+                    <label id="firstname_label">First Name *</label>
+                    <input id="firstname_input" type="text" name="first_name" required>
+                </div>
+
+                <div id="lastname">
+                    <label id="lastname_label">Last Name *</label>
+                    <input id="lastname_input" type="text" name="last_name" required>
+                </div>                
+            </div>
+
+            <div id="email_address">
+                <label id="email_label">Email Address *</label>
+                <input id="email_input" type="text" name="email_address" required>
+            </div>
+
+            <div id="query_group">
+
+                <label id="query_label">Query Type *</label>
+
+                <div id="query_option">
+                    <label class="radio_option">    
+                        <input id="query_input" type="radio" name="query" value="general" required>General Enquiry
+                    </label>
+
+                    <label class="radio_option">
+                        <input id="support_input" type="radio" name="query" value="support" required>Support Request
+                    </label>
+                
+                </div>
+                
+            </div>
+
+            <div id="message_group">
+                <label id="message_label">Message</label>
+                <textarea id="email_area" type="text" name="message" required></textarea>
+            </div>
+
+            <div id="check_group">
+               <input id="checkbox_input" type="checkbox" name="consent" required>
+               <label>I consent to being contacted by the team *</label> 
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+      
+   <script src="script.js"></script>
+</body>
+</html>
